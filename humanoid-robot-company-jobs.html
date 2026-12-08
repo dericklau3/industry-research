@@ -1,10 +1,16 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>机器人社招岗位索引</title><style>
 :root{color:#17282a;background:#f3f5f0;font:16px/1.55 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;--ink:#17282a;--muted:#536765;--line:#d8e0d9;--accent:#086458}*{box-sizing:border-box}body{margin:0}a{color:var(--accent);text-underline-offset:3px}button,input,select{font:inherit}button,summary,select{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #148b7c;outline-offset:3px}.shell{width:min(1130px,calc(100% - 40px));margin:auto}.hero{background:#142e30;color:#f1f7ee;border-bottom:5px solid #95c9a8;padding:32px 0 58px}.logo{font-size:13px;letter-spacing:.14em;color:#a9d7bf;font-weight:700}.hero h1{font-size:clamp(31px,6vw,52px);line-height:1.17;margin:13px 0 10px;letter-spacing:-.04em}.hero p{margin:0;color:#c2d7cd}.panel{position:relative;margin-top:-29px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 6px 22px #233a3010}.label,label>span{display:block;font-size:14px;font-weight:700;margin-bottom:5px}.search{display:flex;gap:10px;align-items:end}.search label{flex:1;min-width:0}input,select,button{min-height:44px;border:1px solid #a9beb6;border-radius:8px;background:#fff;color:var(--ink);padding:8px 11px}input,select{width:100%}input[type=search]{background:#f8faf7}.filters{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:13px;margin-top:14px}.note,.meta,small{color:var(--muted);font-size:14px}.note{margin:13px 0 0}.reports{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:25px 0 10px}.reports p{margin:0}.reports strong{font-size:19px}.list{display:grid;gap:11px}.job{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px 19px}.job-head{display:flex;justify-content:space-between;gap:12px}.eyebrow,.badge{font-size:14px;font-weight:700;color:var(--accent)}.badge{background:#e3f3e8;border-radius:6px;padding:3px 7px;white-space:nowrap;align-self:start}.badge.dim{color:#5b514b;background:#f3ede3}.job h2{font-size:19px;line-height:1.3;margin:3px 0;font-weight:750}.original{font-size:14px;color:var(--muted);margin:4px 0 0}.meta{margin:8px 0}.req{border-left:3px solid #acd1b8;margin:12px 0;padding:0 0 0 11px;white-space:pre-line;overflow-wrap:anywhere}.pay{margin:8px 0;white-space:pre-line}.job a{display:inline-block;margin-right:14px}.pages{display:flex;justify-content:center;align-items:center;gap:12px;margin:19px 0 28px}button:disabled{opacity:.45;cursor:default}button:not(:disabled):hover{background:#e9f2e7}#coverage{margin:8px 0 26px;border-top:1px solid var(--line);padding-top:14px}#coverage summary{font-weight:700;color:var(--accent)}.coverage-list{list-style:none;padding:0;display:grid;gap:8px}.coverage-list li{padding:9px 10px;background:#fff;border-radius:6px}.coverage-list span{color:var(--muted);font-size:14px}footer{padding-bottom:24px}.empty{padding:28px;text-align:center;background:white;border-radius:12px}.skip{position:absolute;left:-9999px}.skip:focus{top:6px;left:6px;background:#fff;padding:7px;z-index:5}
 @media(max-width:620px){.shell{width:calc(100% - 24px)}.hero{padding-top:22px}.panel{padding:13px}.filters{grid-template-columns:1fr 1fr}.filters label:first-child{grid-column:auto}.job{padding:14px}.job-head{flex-wrap:wrap;gap:4px}.reports{flex-wrap:wrap}.search{gap:6px}.note{font-size:13px}}
+.job-categories{margin:0 0 16px;padding:0 0 15px;border-bottom:1px solid var(--line)}.category-shortcuts{display:flex;flex-wrap:wrap;gap:7px}.category-shortcuts button{border-radius:22px;padding:6px 12px;min-height:40px;color:var(--accent);font-size:14px}.category-shortcuts button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}.category-layout{display:grid;grid-template-columns:minmax(190px,1fr) 2.4fr;align-items:end;gap:13px;margin-top:11px}.category-layout .note{margin:0 0 4px}.category-tag{font-weight:650;color:var(--accent)}@media(max-width:620px){.category-layout{grid-template-columns:1fr;gap:7px}.category-shortcuts button{min-height:44px}.job-categories{margin-bottom:12px}} 
 </style></head><body>
 <a class="skip" href="#q">跳到搜索</a>
 <header class="hero"><div class="shell"><div class="logo">具身智能 · 招聘资料</div><h1>机器人社招岗位索引</h1><p>用公司、岗位、城市或技能查找。官网要求、薪资和投递链接放在一起。</p></div></header>
 <main class="shell"><section class="panel" aria-label="搜索和筛选">
+<section class="job-categories" aria-label="岗位分类">
+<div class="label" id="category-shortcuts-label">按工作方向找岗位</div>
+<div class="category-shortcuts" id="category-shortcuts" role="group" aria-labelledby="category-shortcuts-label"></div>
+<div class="category-layout"><label><span>岗位分类</span><select id="category"><option value="all">全部岗位</option></select></label><p class="note">「转行优先看」汇总装配、维修、数据采集与现场交付，跳过标题明确写夜班和官网已标记暂不可申请的岗位，并优先展示标题明确与机器人相关的岗位。汽车售后单独分类。分类按岗位名称和部门归纳，不等于已确认符合学历、经验或班次条件。</p></div>
+</section>
 <div class="search"><label><span>搜索关键词</span><input id="q" type="search" placeholder="例如：乐聚 装配、智元 上海、Optimus、ROS2" autocomplete="off"></label><button id="reset" type="button">清空</button></div>
 <div class="filters"><label><span>公司</span><select id="company"></select></label><label><span>岗位要求</span><select id="requirements"><option value="all">全部</option><option value="known">只看有具体要求</option><option value="missing">只看要求待核</option></select></label><label><span>来源</span><select id="source"><option value="all">全部来源</option><option value="official">公司官网 / 官方招聘系统</option><option value="board">招聘平台补充</option></select></label><label><span>学历条件</span><select id="education"><option value="all">全部保留岗位</option><option value="open">本科或以下，未见统招或全日制硬要求</option><option value="nonfull">官网明确接受非全日制学历</option><option value="explicit">官网明确无学历门槛</option><option value="flexible">学历可用等效条件替代</option><option value="unstated">官网未列学历</option><option value="preferred">学历仅为偏好</option><option value="ambiguous">官网措辞需招聘方确认</option><option value="unclear">待核：未确认官网正文</option><option value="no_description">官网没有完整任职说明</option><option value="unavailable">原官网岗位暂不可申请</option></select></label></div>
 <p class="note" id="education-note"></p><p class="note">多个词用空格隔开。未见硬要求不等于招聘方已确认；班次、薪资和是否在招请以原文为准。</p>
@@ -24,13 +30,72 @@ const decoded=new Blob([payload]).stream().pipeThrough(new DecompressionStream('
 const data=JSON.parse(await new Response(decoded).text());
 const norm=v=>String(v??'').normalize('NFKC').toLowerCase().replace(/[\s\u200b]+/g,' ').trim();
 const $=id=>document.getElementById(id), pageSize=24, fmt=n=>n.toLocaleString('zh-CN');
-const records=data.jobs.map((entry,i)=>{const [company,title,city,type,requirements,pay,status,links,team,source,notes,education]=entry;return {education,company,title,city,type,requirements,pay,status,links,team,source,notes,i, known:!!requirements&&!/^(?:详情未核|详情页待|未提取到明确要求|岗位要求待核)/.test(requirements), hay:norm([company,title,city,type,requirements,pay,team,status,notes,links.map(x=>x[1]).join(' ')].join(' '))}});
-function matches(list,{query='',company='',status='all',source='all',education='all'}={}) {
+const jobGroups=[
+ ['assembly','装配与调试'],['repair','维修与维保'],['data','数据采集与遥操作'],['field','现场交付与技术支持'],
+ ['manufacturing','生产、工艺与自动化'],['quality','质量与硬件测试'],['software','软件、算法与 IT'],['hardware','硬件、机械与电气研发'],
+ ['ops','运营、供应链与物流'],['product','产品与项目管理'],['business','销售、市场与客服'],['corporate','人事、财务、法务与行政'],['vehicle','汽车售后与门店服务'],['facility','建筑设施、能源与安全'],['other','其他／未明确']
+];
+const groupLabel=Object.fromEntries(jobGroups);
+const starterGroups=['assembly','repair','data','field'];
+function classifyJob(title,team=''){
+ const t=norm(title).replace(/[‐‑–—]/g,'-');
+ const has=re=>re.test(t);
+ const d=norm(team);
+ const robot=has(/robot(?:ic|s)?|optimus|humanoid|机器人|ロボット|로봇|具身|机械臂|機械臂/iu);
+ if(d==='vehicle service'&&!robot)return 'vehicle';
+ if(has(/robotaxi fleet support supervisor|fleet (?:operations|support) (?:supervisor|manager)|车队.{0,4}(?:运营|調度|调度)/iu))return 'ops';
+ if(has(/field repair|(?:robot|vehicle|equipment|service|maintenance) (?:repair )?(?:technician|mechanic)|\bmechanic\b|automechanik|automechaniker|bilmekaniker|service technik|instandhalt|維修|维修|维保|保全技|机修|設備保全|维护技|板金|鈑金|碰撞修复|喷漆技|噴漆技|body repair|paint technician|mécanicien/iu))return 'repair';
+ if(has(/field service (?:engineer|specialist)|field (?:application|support) engineer|forward deployed|customer (?:support|success) engineer|\bfde\b|\bfae\b|deployment (?:engineer|technician|specialist)|commissioning (?:engineer|technician|specialist)|现场交付|现场应用|现场支持|现场服务|现场技师|解决方案工程师|运维支持工程师|技术支持工程师|驻场|交付工程|实施工程|应用工程师|售后技术支持|installation technician/iu))return 'field';
+ if(has(/\b(?:software|firmware|backend|front.?end|full.?stack|embedded software|algorithm|machine learning|devops|mlops|sre|infosec|cybersecurity)\b|软件|軟體|算法|后端|前端|嵌入式软件|云平台|信息安全|数据平台|云原生|嵌入式开发|嵌入式方向|app.{0,2}开发|distributed systems|physical ai|artificial intelligence|data engineer|database|it工程|it support|computer vision|robot perception|\bros2?\b/iu))return 'software';
+ if(has(/teleoperat|遥操作|遥操|遙控操作|motion capture|动捕|動捕|data (?:collection|capture|label(?:l)?ing|annotation|operations)|数据(?:采集|标注|運維|运维)|數據(?:採集|標註)|robot (?:operator|trainer)|机器人(?:操作员|训练师|训练员|操作技师)|具身数采|roboterbediener/iu))return 'data';
+ if(has(/(?:hardware|mechanical|electrical|electronics|mechatroni\w*) design|(?:mechanical|electrical|electronics|hardware|mechanism|mechatronics|thermal|circuit|pcb) (?:engineer|designer)|机械(?:研发|设计|工程师)|线束工程|wire harness engineer|thermal analysis|concept engineer|系统工程师|systems integration engineer|电机工程师|驱动器工程|硬件系统|热管理|結構設計|结构工程|机械结构|电气设计|電氣設計|电路设计|电机研发|硬件(?:研发|工程|设计)|原理图|工业设计/iu))return 'hardware';
+ if(has(/quality|(?:sqe|tqc|qc|oqc|iqc|ate)|功能安全|质检|質檢|质量|品質|可靠性|验证|驗證|test (?:technician|engineer|operator)|tester|测试|測試|prüfung|inspection/iu))return 'quality';
+ if(has(/(?:manufacturing|production|process|industrialization|tooling|controls|automation|industrial) (?:engineer|technician|operator|supervisor|manager)|supplier industrialization|machinist|\bcnc\b|工艺|工藝|产线|產線|生产|生産|制造|製造|自動化|自动化|机加工|焊接|车间|atelier de production/iu))return 'manufacturing';
+ if(has(/\b(?:assembly|assembler|fitter|montage|monteur|montador)\b|装配|裝配|组装|組裝|裝機|总装|調試|调试|整机集成|integration technician|prototype (?:build|technician)|組立/iu))return 'assembly';
+ if(has(/program manager|project manager|product manager|product owner|项目(?:经理|管理)|專案經理|产品(?:经理|管理|负责人)|產品經理|项目主管|geschäftsführer/iu))return 'product';
+ if(has(/sales|marketing|customer (?:service|success|support)|service advisor|business development|account (?:manager|executive)|salesperson|vertrieb|verkauf|conseiller|销售|銷售|客服|售前|商务|商務|市场|市場|营销|客戶服務|客户服务|ブランド|品牌|客户成功|客戶成功/iu))return 'business';
+ if(has(/finance|accountant|accounting|legal|paralegal|human resources|\bhr\b|recruit|administrativ|payroll|treasury|compliance|财务|財務|会计|會計|法务|法務|人力|招聘专员|行政|office manager|back office|accounting|账务|合规|审计/iu))return 'corporate';
+ if(has(/supply chain|warehouse|logistic|procurement|inventory|buyer|fleet|operations|material handler|运营|運營|供应链|供應鏈|global supply|库管|采购|採購|仓储|倉儲|物流|计划员/iu))return 'ops';
+ if(has(/architect|construction|facility|facilities|electrician|plumber|fire protection|environmental health|occupational safety|建筑|基建|园区设施|消防|职业健康|水电暖通|环保|エネルギー/iu))return 'facility';
+ if(/construction|facilities|charging|solar & storage|environmental, health, safety/.test(d))return 'facility';
+ if(/operations & business support/.test(d))return 'ops';
+ if(d==='people')return 'corporate';
+ if(/hardware|energy engineering|tesla si/.test(d))return 'hardware';
+ if(/supply chain|logistics|business operations/.test(d))return 'ops';
+ if(/human resources|legal|finance|accounting|administration/.test(d))return 'corporate';
+ if(/sales|marketing|customer support/.test(d))return 'business';
+ if(/manufacturing|production/.test(d))return 'manufacturing';
+ if(/software|information technology/.test(d))return 'software';
+ return 'other';
+}
+function priorityScore(x){
+ const title=norm(x.title);
+ const robot=/机器人|具身|机械臂|機械臂|ロボット|로봇|(?:robot(?:ics?)?|optimus|humanoid|teleopw*)|遥操/.test(title);
+ return (robot?100:0)+(x.source==='official'?10:0)+(x.known?6:0)+({data:4,assembly:3,repair:2,field:1}[x.category]||0);
+}
+function categoryMatches(x,c){
+ if(c==='all')return true;
+ if(c==='priority')return starterGroups.includes(x.category)&&x.education!=='unavailable'&&!/夜班|夜间轮班|夜間輪班|night shift|overnight shift|nachtschicht|夜勤/iu.test(x.title);
+ return x.category===c;
+}
+const records=data.jobs.map((entry,i)=>{const [company,title,city,type,requirements,pay,status,links,team,source,notes,education]=entry;return {category:classifyJob(title,team),education,company,title,city,type,requirements,pay,status,links,team,source,notes,i, known:!!requirements&&!/^(?:详情未核|详情页待|未提取到明确要求|岗位要求待核)/.test(requirements), hay:norm([company,title,city,type,requirements,pay,team,status,notes,links.map(x=>x[1]).join(' ')].join(' '))}});
+function matches(list,{query='',company='',status='all',source='all',education='all',category='all'}={}) {
  const words=norm(query).split(' ').filter(Boolean);
- return list.filter(x=>(!company||x.company===company)&&(status==='all'||(status==='known'?x.known:!x.known))&&(source==='all'||x.source===source)&&(education==='all'||x.education===education)&&words.every(w=>x.hay.includes(w)));
+ return list.filter(x=>(!company||x.company===company)&&(status==='all'||(status==='known'?x.known:!x.known))&&(source==='all'||x.source===source)&&(education==='all'||x.education===education)&&categoryMatches(x,category)&&words.every(w=>x.hay.includes(w)));
 }
 function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
 function link(label,url){try{const u=new URL(url);if(!['https:','http:'].includes(u.protocol))return null;const a=el('a',label);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a}catch{return null}}
+const categoryCounts={all:records.length,priority:records.filter(x=>categoryMatches(x,'priority')).length};
+for(const r of records)categoryCounts[r.category]=(categoryCounts[r.category]||0)+1;
+function addCategoryOption(key,label){const opt=el('option',label+'（'+fmt(categoryCounts[key]||0)+'）');opt.value=key;$('category').append(opt)}
+$('category').options[0].textContent='全部岗位（'+fmt(records.length)+'）';
+for(const [key,label] of [['priority','转行优先看'],...jobGroups])addCategoryOption(key,label);
+const categoryButtons=new Map();
+for(const key of ['all','priority',...starterGroups]){
+ const b=el('button',(key==='all'?'全部岗位':key==='priority'?'转行优先看':groupLabel[key])+' · '+fmt(categoryCounts[key]||0));
+ b.type='button';b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>{$('category').value=key;update()});
+ $('category-shortcuts').append(b);categoryButtons.set(key,b);
+}
 const names=[...new Set([...data.coverage.map(r=>r[1]),...records.map(r=>r.company)].filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
 for(const [name,label] of [['','全部公司'],...names.map(n=>[n,n])]){const opt=el('option',label);opt.value=name;$('company').append(opt)}
 for(const [tier,name,total,checked,unread,note,url] of data.coverage){const li=el('li');li.append(el('strong',name),el('span','　'+tier+' · 官网收录 '+fmt(total)+' 条'));const u=link('　官网来源',url);if(u)li.append(u);if(note)li.append(el('div',note,'meta'));$('companies').append(li)}
@@ -44,6 +109,7 @@ function card(x){
  if(original.length)title.append(el('p',original.join(' '),'original'));
  head.append(title,el('span',x.source==='board'?'招聘平台':(x.known?'有具体要求':'要求待核'),x.source==='board'||!x.known?'badge dim':'badge'));
  article.append(head,el('p',[x.city||'地点未明确',x.type,x.team].filter(Boolean).join(' · '),'meta'));
+ article.append(el('p','岗位分类：'+groupLabel[x.category],'meta category-tag'));
  article.append(el('p','学历条件：'+eduLabel[x.education],'meta'));
  article.append(el('p',x.known?'岗位要求：'+x.requirements:'岗位要求：未核到具体要求，不能视为无门槛。','req'));
  article.append(el('p','薪资：'+(x.pay||'未披露'),'pay'));
@@ -59,10 +125,10 @@ function paint(move=false){
  $('pages').hidden=results.length===0;$('pages').style.display=results.length?'':'none';$('page').textContent=page+' / '+max;$('prev').disabled=page<=1;$('next').disabled=page>=max;
  if(move)$('count').scrollIntoView({block:'start'});
 }
-function update(){page=1;results=matches(records,{query:$('q').value,company:$('company').value,status:$('requirements').value,source:$('source').value,education:$('education').value});paint()}
+function update(){page=1;const category=$('category').value;for(const [key,b] of categoryButtons)b.setAttribute('aria-pressed',String(key===category));results=matches(records,{query:$('q').value,company:$('company').value,status:$('requirements').value,source:$('source').value,education:$('education').value,category});if(category==='priority')results.sort((a,b)=>priorityScore(b)-priorityScore(a)||a.i-b.i);paint()}
 $('q').addEventListener('input',update);
-for(const id of ['company','requirements','source','education'])$(id).addEventListener('change',update);
-$('reset').addEventListener('click',()=>{$('q').value='';$('company').value='';$('requirements').value='all';$('source').value='all';$('education').value='all';update();$('q').focus()});
+for(const id of ['company','requirements','source','education','category'])$(id).addEventListener('change',update);
+$('reset').addEventListener('click',()=>{$('q').value='';$('company').value='';$('requirements').value='all';$('source').value='all';$('education').value='all';$('category').value='all';update();$('q').focus()});
 $('prev').addEventListener('click',()=>{if(page>1){--page;paint(true)}});
 $('next').addEventListener('click',()=>{if(page*pageSize<results.length){++page;paint(true)}});
 update();
